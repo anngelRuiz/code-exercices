@@ -1,0 +1,47 @@
+https://getlearntech.com/java-8-coding-and-programming-interview-questions/
+
+Study:
+Sum of Squares of Even Numbers (filter, mapToInt, sum)
+Sum of Squares of Even Numbers Printing each elemnt and print the sum, all in one code line (filter, mapToInt, sum) *
+Group Words by Their Lengths (groupingBy)
+
+
+Multiply elements
+
+peek()
+Calculate the Average of a List of Integers (average)
+Convert a List of Strings to Uppercase (map)
+Convert a List of Strings to Lowercase (map)
+Convert a List of Strings to Capital case (map)
+Remove Duplicate Elements from a List
+Count Strings Starting with a Specific Letter (filter, count)
+Find Maximum and Minimum Values in a List (mapToInt, max, min)
+Sum of Squares of Even Numbers (filter, mapToInt, sum)
++ Sum of Squares of Even Numbers Printing each elemnt and print the sum, all in one code line (filter, mapToInt, sum)
+Group Words by Their Lengths (groupingBy)
+
+
+Methods:
+peek()
+
+count()
+sum()
+min()
+max()
+average
+sorted()
+distinct()
+
+filter()
+map()
+mapToInt()
+flatMap()
+
+reduce()
+
+anyMatch()
+allMatch()
+
+groupingBy()
+
+Collectors.

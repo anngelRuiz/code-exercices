@@ -1,0 +1,6 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(’Ï–Öıÿÿÿÿ8í„¾¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(²Ôòê8ù„¾¸Ø2
+L	java:S106"+Replace this use of System.out by a logger.(„ÀØàÿÿÿÿÿ8ù„¾¸Ø2
+`
+java:S1144"CRemove this unused private "countStartingSpecificLetterOrg" method.(³­8û„¾¸Ø2

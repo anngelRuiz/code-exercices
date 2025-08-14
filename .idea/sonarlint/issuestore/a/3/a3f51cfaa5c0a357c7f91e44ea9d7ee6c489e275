@@ -1,0 +1,14 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Æ°³îþÿÿÿÿ8¬……“Ö2
+X	java:S125
+"<This block of commented-out lines of code should be removed.(¯¨§8²à…“Ö2
+t
+java:S4276"RRefactor this code to use the more specialised Functional Interface 'IntPredicate'(¤µŒ²ÿÿÿÿÿ8³……“Ö2
+G	java:S106"+Replace this use of System.out by a logger.(¤Þ•Å8´……“Ö2
+G	java:S106"+Replace this use of System.out by a logger.(Íÿµê8´……“Ö2
+G	java:S106"+Replace this use of System.out by a logger.(«‘ýÿ8µ……“Ö2
+L	java:S106"+Replace this use of System.out by a logger.(í·É¨ùÿÿÿÿ8µ……“Ö2
+L	java:S106%"+Replace this use of System.out by a logger.(×àæÏþÿÿÿÿ8·……“Ö2
+t
+java:S4276)"RRefactor this code to use the more specialised Functional Interface 'IntPredicate'(÷Üƒåþÿÿÿÿ8¸……“Ö2
+G	java:S106+"+Replace this use of System.out by a logger.(œ®¼¾8¸……“Ö2

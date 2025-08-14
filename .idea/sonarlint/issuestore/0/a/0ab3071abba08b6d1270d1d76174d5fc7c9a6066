@@ -1,0 +1,12 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(–óëÖÿÿÿÿÿ8†¯‚¹Ø2
+L	java:S106"+Replace this use of System.out by a logger.(®¨òùùÿÿÿÿ8¯‚¹Ø2
+G	java:S106"+Replace this use of System.out by a logger.(ªÙ…¡8¯‚¹Ø2
+o
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(¯«åÜ8¯‚¹Ø2
+o
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(È†¡Ô8¯‚¹Ø2
+Q
+java:S1128"4Remove this unused import 'java.util.stream.Stream'.(ó÷”8¯‚¹Ø2
+S
+java:S1144"1Remove this unused private "lowerCaseOrg" method.(ã¹ˆ«ùÿÿÿÿ8¯‚¹Ø2

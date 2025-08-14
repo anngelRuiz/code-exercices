@@ -1,0 +1,15 @@
+
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Ï‹–œ8¼Œ‹¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(„ŽºÆ8ÂŒ‹¸Ø2
+O
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ8ÃŒ‹¸Ø2
+M
+java:S1128"+Remove this unused import 'java.util.List'.(Õë±Äøÿÿÿÿ8ÃŒ‹¸Ø2
+_
+java:S1128"=Remove this unused import 'java.util.NoSuchElementException'.(®“ÿéúÿÿÿÿ8ÃŒ‹¸Ø2
+Q
+java:S1128"/Remove this unused import 'java.util.Optional'.(¨˜ëÝüÿÿÿÿ8ÃŒ‹¸Ø2
+Z
+java:S1128"8Remove this unused import 'java.util.function.Consumer'.(Ì†ƒÔùÿÿÿÿ8ÃŒ‹¸Ø2
+U
+java:S1128"8Remove this unused import 'java.util.function.Function'.(»³Íž8ÃŒ‹¸Ø2

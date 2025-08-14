@@ -1,0 +1,12 @@
+
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(‹ÅÙ±8âÓÒºØ2
+C
+java:S3864"!Remove this use of "Stream.peek".(«ƒº³şÿÿÿÿ8çÓÒºØ2
+L	java:S106"+Replace this use of System.out by a logger.(«ƒº³şÿÿÿÿ8èÓÒºØ2
+L	java:S106"+Replace this use of System.out by a logger.(¹¦…‡úÿÿÿÿ8èÓÒºØ2
+C
+java:S3864"!Remove this use of "Stream.peek".(¾İÛ³ûÿÿÿÿ8éÓÒºØ2
+L	java:S106"+Replace this use of System.out by a logger.(¾İÛ³ûÿÿÿÿ8†ÔºØ2
+L	java:S106"+Replace this use of System.out by a logger.(òşÚúøÿÿÿÿ8†ÔºØ2
+Z
+java:S1128"8Remove this unused import 'java.util.stream.Collectors'.(Óóº´úÿÿÿÿ8¸ÓºØ2

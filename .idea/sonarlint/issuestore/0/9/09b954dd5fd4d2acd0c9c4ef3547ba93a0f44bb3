@@ -1,0 +1,7 @@
+
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ëöÎ8½Ÿô‘Ö2
+L	java:S106"+Replace this use of System.out by a logger.(ã¿¢Ôùÿÿÿÿ8ÄŸô‘Ö2
+t
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(¾×÷ãúÿÿÿÿ8ÄŸô‘Ö2
+P
+java:S1144".Remove this unused private "sortList2" method.(÷¥Êßşÿÿÿÿ8ÆŸô‘Ö2

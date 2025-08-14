@@ -1,0 +1,3 @@
+Case uses:
+Configuraciones Globales:
+Conexion de bases sde datos

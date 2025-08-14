@@ -1,0 +1,7 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¦¢¾æûÿÿÿÿ
+i
+java:S2975-"SRemove this "clone" implementation; use a copy constructor or copy factory instead.(Ÿê¯Û
+^
+java:S1182-"HUse super.clone() to create and seed the cloned instance to be returned.(Ÿê¯Û
+V	java:S1252"<This block of commented-out lines of code should be removed.(òß¿•üÿÿÿÿ

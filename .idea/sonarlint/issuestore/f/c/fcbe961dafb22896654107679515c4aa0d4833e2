@@ -1,0 +1,10 @@
+
+k
+java:S1149"PReplace the synchronized class "Stack" by an unsynchronized one such as "Deque".(ÑÖÙƒıÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(šåí
+@	java:S106"+Replace this use of System.out by a logger.(ÌÊé†
+@	java:S106"+Replace this use of System.out by a logger.(ÓØ›ÿ
+I
+java:S1128".Remove this unused import 'java.util.HashMap'.(™˜”€ùÿÿÿÿ
+E
+java:S1128"*Remove this unused import 'java.util.Map'.(¼è½Òşÿÿÿÿ

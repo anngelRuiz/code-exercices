@@ -1,0 +1,11 @@
+
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(‹ÅÙ±8ûİÙÖ2
+G	java:S106"+Replace this use of System.out by a logger.(¾Æ÷æ8‚ŞÙÖ2
+C
+java:S3864"!Remove this use of "Stream.peek".(¸”Øµüÿÿÿÿ8ƒŞÙÖ2
+C
+java:S3864"!Remove this use of "Stream.peek".(¸”Øµüÿÿÿÿ8÷ªÚÖ2
+L	java:S106"+Replace this use of System.out by a logger.(¸”Øµüÿÿÿÿ8ƒŞÙÖ2
+L	java:S106"+Replace this use of System.out by a logger.(¸”Øµüÿÿÿÿ8øªÚÖ2
+Z
+java:S1144"=Remove this unused private "sumSquaresOfEvenNumbers2" method.(ÿŒö¦8„ŞÙÖ2

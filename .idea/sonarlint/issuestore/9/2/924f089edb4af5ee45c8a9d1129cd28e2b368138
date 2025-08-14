@@ -1,0 +1,70 @@
+
+o	java:S135×"YReduce the total number of break and continue statements in this loop to use at most one.(çõ¢µ
+l	java:S117—"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¿ŸÆýÿÿÿÿ
+g	java:S117˜"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(çÉœ‹
+g	java:S117«"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ëž€²
+0
+java:S1220""Move this file to a named package.
+k
+java:S1149"PReplace the synchronized class "Stack" by an unsynchronized one such as "Deque".(ÑÖÙƒýÿÿÿÿ
+S
+java:S1854"8Remove this useless assignment to local variable "arr1".(¹Í¡ûÿÿÿÿ
+D
+java:S1481")Remove this unused "arr1" local variable.(¹Í¡ûÿÿÿÿ
+@	java:S106"+Replace this use of System.out by a logger.(•êÐ·
+E	java:S106>"+Replace this use of System.out by a logger.(Ú°‚ÿÿÿÿÿÿ
+E	java:S106H"+Replace this use of System.out by a logger.(”Åé•øÿÿÿÿ
+@	java:S106I"+Replace this use of System.out by a logger.(©ž“Ä
+P	java:S125P"<This block of commented-out lines of code should be removed.(§Åö
+V	java:S125g"<This block of commented-out lines of code should be removed.(âê¥Ïþÿÿÿÿ
+V	java:S125q"<This block of commented-out lines of code should be removed.(§¹œ÷úÿÿÿÿ
+W	java:S125‹"<This block of commented-out lines of code should be removed.(ª”¼­ûÿÿÿÿ
+R	java:S125Ì"<This block of commented-out lines of code should be removed.(Ž²ÌÐ
+F	java:S106ë"+Replace this use of System.out by a logger.(ƒìîüýÿÿÿÿ
+A	java:S106ð"+Replace this use of System.out by a logger.(£üà‰
+F	java:S106ó"+Replace this use of System.out by a logger.(ßöëÝýÿÿÿÿ
+F	java:S106ø"+Replace this use of System.out by a logger.(ºïûÿÿÿÿ
+F	java:S106ú"+Replace this use of System.out by a logger.(ƒìîüýÿÿÿÿ
+F	java:S106ü"+Replace this use of System.out by a logger.(ð³æÂûÿÿÿÿ
+D
+java:S1125ƒ"(Remove the unnecessary boolean literals.(‚—õ¸ýÿÿÿÿ
+F	java:S106‡"+Replace this use of System.out by a logger.(§¼¡ßýÿÿÿÿ
+F	java:S106ˆ"+Replace this use of System.out by a logger.(‰ª‡×ýÿÿÿÿ
+A	java:S106‰"+Replace this use of System.out by a logger.(¯³”¤
+W	java:S125"<This block of commented-out lines of code should be removed.(Ü§˜’úÿÿÿÿ
+=
+java:S1168ž"&Return an empty array instead of null.(¥¹ï
+R	java:S125¢"<This block of commented-out lines of code should be removed.(¦½ª¯
+R	java:S125½"<This block of commented-out lines of code should be removed.(÷ÓîÚ
+]
+java:S1126ñ"AReplace this if-then-else statement by a single return statement.(©ñ‚úýÿÿÿÿ
+Z
+java:S1155ñ">Use isEmpty() to check whether the collection is empty or not.(©ñ‚úýÿÿÿÿ
+A	java:S106‹"+Replace this use of System.out by a logger.(×•œ²
+A	java:S106Ž"+Replace this use of System.out by a logger.(»€’À
+F	java:S106’"+Replace this use of System.out by a logger.(ªÓ¼áþÿÿÿÿ
+W	java:S125°"<This block of commented-out lines of code should be removed.(¤Êí…ýÿÿÿÿ
+A	java:S106Ï"+Replace this use of System.out by a logger.(¿±‚
+^
+java:S1612Ó"BReplace this lambda with method reference 'Comparable::compareTo'.(¤Õà¤ùÿÿÿÿ
+F	java:S106Ó"+Replace this use of System.out by a logger.(¤Õà¤ùÿÿÿÿ
+F	java:S106×"+Replace this use of System.out by a logger.(¶„Ëúÿÿÿÿ
+A	java:S106Û"+Replace this use of System.out by a logger.(ŽÖÇ½
+R	java:S125ô"<This block of commented-out lines of code should be removed.(©ƒù°
+Y
+java:S1612ü"BReplace this lambda with method reference 'Comparable::compareTo'.(Ë„¯Û
+A	java:S106ÿ"+Replace this use of System.out by a logger.(¥…þ‚
+R	java:S125†"<This block of commented-out lines of code should be removed.(Ýë¥×
+W	java:S125Ž"<This block of commented-out lines of code should be removed.(Ö»œïüÿÿÿÿ
+W	java:S125’"<This block of commented-out lines of code should be removed.(åÖÙÅøÿÿÿÿ
+W	java:S125•"<This block of commented-out lines of code should be removed.(õºçµýÿÿÿÿ
+W	java:S125—"<This block of commented-out lines of code should be removed.(žè­ˆþÿÿÿÿ
+W	java:S125Ÿ"<This block of commented-out lines of code should be removed.(óáøÿÿÿÿ
+W	java:S125Ï"<This block of commented-out lines of code should be removed.(ÔŸíÝÿÿÿÿÿ
+W	java:S125Œ"<This block of commented-out lines of code should be removed.(ÔŸíÝÿÿÿÿÿ
+J
+java:S1128"4Remove this unused import 'todelete.MyGenericClass'.(ôÎéç
+S
+java:S1128"8Remove this unused import 'java.util.stream.Collectors'.(Óóº´úÿÿÿÿ
+B
+java:S1144Œ"+Remove this unused private "twoSum" method.(ÓÇÔ‰

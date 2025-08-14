@@ -1,0 +1,8 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(’Ï–Öýÿÿÿÿ8¬ôÃ¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(²Ôòê8´ôÃ¸Ø2
+L	java:S106"+Replace this use of System.out by a logger.(ëå€¸úÿÿÿÿ8´ôÃ¸Ø2
+o
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(³µ³’8µôÃ¸Ø2
+T
+java:S1144"7Remove this unused private "findEvenNumbersOrg" method.(ô²æè8•šÄ¸Ø2

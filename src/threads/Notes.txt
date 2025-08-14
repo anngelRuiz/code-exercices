@@ -1,0 +1,17 @@
+Extending the Thread class
+
+Implementing the Runnable interface
+
+Anonymous class implementing Runnable
+
+Lambda expression implementing Runnable (Java 8+)
+
+Anonymous subclass of Thread
+
+Using Callable with ExecutorService and Future
+
+Using ExecutorService framework
+
+Using parallel streams and Fork/Join framework
+
+Using Virtual Threads (JDK 19+)

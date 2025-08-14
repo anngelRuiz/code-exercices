@@ -1,0 +1,18 @@
+Add:
+Records, java 14
+
+java17?
+Switch expressions and patter matching
+Text Blocks
+
+java 21?
+Records Patterns
+Unnamed Classes and Instance Main methods
+Patterns Matching for Switch
+Sequenced Collections
+
+Security, copy Arraylist
+
+
+Check
+https://openjdk.org/jeps/441

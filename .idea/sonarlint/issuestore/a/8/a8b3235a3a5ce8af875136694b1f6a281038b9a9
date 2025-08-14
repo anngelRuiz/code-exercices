@@ -1,0 +1,10 @@
+
+c
+java:S1192"FDefine a constant instead of duplicating this literal "Alice" 4 times.(Ÿûêï8ûÒÌÖ2
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(‹ÅÙ±8üÒÌÖ2
+o	java:S100"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Ê¹Áúûÿÿÿÿ8†ÓÌÖ2
+o
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(ª™¨¹8‡ÓÌÖ2
+L	java:S106"+Replace this use of System.out by a logger.(“ŠÒ›ûÿÿÿÿ8ˆÓÌÖ2
+o	java:S100"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(‡ÑÃçÿÿÿÿÿ8ˆÓÌÖ2
+L	java:S106""+Replace this use of System.out by a logger.(õ÷Òéıÿÿÿÿ8ŠÓÌÖ2

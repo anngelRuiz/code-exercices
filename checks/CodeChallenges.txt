@@ -1,0 +1,48 @@
+/-------------------------------------------------/
+
+Sort Collection
+Reverse Collection
+Binary Search
+Merge Sort
+Merge List
+Convert List to Array
+Convert Array to List
+Streams
+
+/-------------------------------------------------/
+
+Study:
+Complexity 0(n log n)
+c - 'a'
+
+/-------------------------------------------------/
+
+Logic:
+Permutation
+Palindrome  - String, Integer
+Fibonacci
+FizzBuzz
+TwoSum
+ReverseString
+RotateLeft
+LongestCommonPrefix
+
+/-------------------------------------------------/
+
+Points:
+Use List, Arrays
+Use own logic, java features
+
+
+/-------------------------------------------------/
+String.valueOf()
+Integar.parseInt()
+
+Arrays.toString(nums)
+Arrays.copyOfRange()
+Arrays.binarySearch()
+Arrays.sort()
+Arrays.stream(nums).distinct()
+Arrays.stream(nums).distinct().toArray()
+
+Character.isLetterOrDigit()

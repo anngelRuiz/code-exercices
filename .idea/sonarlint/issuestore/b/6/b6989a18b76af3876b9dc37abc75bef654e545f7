@@ -1,0 +1,7 @@
+
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(½ÊŽŠýÿÿÿÿ
+P
+java:S1118":Add a private constructor to hide the implicit public one.(Ôå¬÷
+q
+java:S4276"VRefactor this code to use the more specialised Functional Interface 'IntUnaryOperator'(¢µ¿ãþÿÿÿÿ
+E	java:S106"+Replace this use of System.out by a logger.(ïÛ›ÿüÿÿÿÿ

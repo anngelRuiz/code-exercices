@@ -1,0 +1,8 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¸·©ùøÿÿÿÿ8çíð¸Ø2
+]	java:S125"<This block of commented-out lines of code should be removed.(ï÷ýèøÿÿÿÿ8ííð¸Ø2
+L	java:S106"+Replace this use of System.out by a logger.( çš˜üÿÿÿÿ8îíð¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(ê§Û8îíð¸Ø2
+L	java:S106"+Replace this use of System.out by a logger.(’íòÄþÿÿÿÿ8ïíð¸Ø2
+b
+java:S1144"@Remove this unused private "groupWordsByTheirLengthsOrg" method.(±±—£ÿÿÿÿÿ8ñíð¸Ø2

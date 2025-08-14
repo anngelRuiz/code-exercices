@@ -1,0 +1,5 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(óü¯Èúÿÿÿÿ8ÿå‰¹Ø2
+L	java:S106"+Replace this use of System.out by a logger.(äÇÛÞúÿÿÿÿ8…æ‰¹Ø2
+X
+java:S1144"6Remove this unused private "calculateAverage2" method.(òòË†ÿÿÿÿÿ8†æ‰¹Ø2

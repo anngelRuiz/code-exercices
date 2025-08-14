@@ -1,0 +1,7 @@
+
+E	java:S106
+"+Replace this use of System.out by a logger.(Éî®ªıÿÿÿÿ
+H
+java:S1128"-Remove this unused import 'java.util.Arrays'.(î–˜Éüÿÿÿÿ
+F
+java:S1128"+Remove this unused import 'java.util.List'.(Õë±Äøÿÿÿÿ

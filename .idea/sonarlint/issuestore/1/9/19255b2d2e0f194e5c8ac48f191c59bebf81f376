@@ -1,0 +1,11 @@
+
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¸“ßÍ8òîì¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(ó­Í8ùîì¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(²Ôòê8ùîì¸Ø2
+G	java:S106"+Replace this use of System.out by a logger.(É€¿–8úîì¸Ø2
+o
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(×Œ˜»8úîì¸Ø2
+o
+java:S6204"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(™ƒù‡8ûîì¸Ø2
+X
+java:S1144"6Remove this unused private "getCharacteresOrg" method.(ÅÁ„¹ùÿÿÿÿ8ıîì¸Ø2

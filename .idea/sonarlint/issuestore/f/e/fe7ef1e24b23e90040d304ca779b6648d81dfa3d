@@ -1,0 +1,13 @@
+
+v	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(‹ÅÙ±8ÍÇîºØ2
+F	java:S106"+Replace this use of System.out by a logger.(ãñíT8ÕÇîºØ2
+=
+java:S3864"!Remove this use of "Stream.peek".(ãñíT8ÕÇîºØ2
+\
+java:S1612"@Replace this lambda with method reference 'System.out::println'.(ãñíT8ÕÇîºØ2
+F	java:S106"+Replace this use of System.out by a logger.(ãñíT8ÕÇîºØ2
+L	java:S106"+Replace this use of System.out by a logger.(öØŠßÿÿÿÿÿ8ÖÇîºØ2
+C
+java:S3864"!Remove this use of "Stream.peek".(öØŠßÿÿÿÿÿ8ÖÇîºØ2
+L	java:S106"+Replace this use of System.out by a logger.(öØŠßÿÿÿÿÿ8ÖÇîºØ2
+]	java:S125 "<This block of commented-out lines of code should be removed.(ê¸‘Ûþÿÿÿÿ8×ÇîºØ2

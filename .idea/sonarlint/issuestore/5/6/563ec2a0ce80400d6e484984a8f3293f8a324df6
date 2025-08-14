@@ -1,0 +1,22 @@
+
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ò“’âûÿÿÿÿ8êßû’Ö2
+X	java:S125
+"<This block of commented-out lines of code should be removed.(æÈªØ8ñßû’Ö2
+}
+java:S4276"[Refactor this code to use the more specialised Functional Interface 'ToIntFunction<String>'(ìÆ­íÿÿÿÿÿ8ñßû’Ö2
+L	java:S106"+Replace this use of System.out by a logger.(Æ–â„ùÿÿÿÿ8óßû’Ö2
+x
+java:S4276"[Refactor this code to use the more specialised Functional Interface 'UnaryOperator<String>'(Õö¨‰8óßû’Ö2
+]
+java:S1612"@Replace this lambda with method reference 'String::toUpperCase'.(Õö¨‰8õßû’Ö2
+L	java:S106"+Replace this use of System.out by a logger.(ª­„§şÿÿÿÿ8õßû’Ö2
+[
+java:S1854 "9Remove this useless assignment to local variable "names".(‰Å¸­úÿÿÿÿ8õßû’Ö2
+L
+java:S1481 "*Remove this unused "names" local variable.(‰Å¸­úÿÿÿÿ8ößû’Ö2
+}
+java:S4276!"[Refactor this code to use the more specialised Functional Interface 'UnaryOperator<String>'(Àìù“øÿÿÿÿ8ößû’Ö2
+b
+java:S1612!"@Replace this lambda with method reference 'String::toUpperCase'.(Àìù“øÿÿÿÿ8ößû’Ö2
+]	java:S125$"<This block of commented-out lines of code should be removed.(©İ¶İùÿÿÿÿ8ößû’Ö2
+L	java:S106("+Replace this use of System.out by a logger.(®ıáëûÿÿÿÿ8÷ßû’Ö2

@@ -1,0 +1,32 @@
+
+r
+java:S1192"PDefine a constant instead of duplicating this literal "Inside runnable" 3 times.(ò­ëŸúÿÿÿÿ8Öİ¡Äè1
+u	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(°•ã8‰’¡Äè1
+n
+java:S1128"QRemove this unnecessary import: java.lang classes are always implicitly imported.(ÙÌôˆ8’¡Äè1
+
+java:S1186"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Çµí‘8’¡Äè1
+o	java:S100"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÑÅÂüüÿÿÿÿ8’¡Äè1
+L	java:S106"+Replace this use of System.out by a logger.(ò­ëŸúÿÿÿÿ8’¡Äè1
+j	java:S100"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ûÍĞ8‘’¡Äè1
+I
+java:S1602",Remove useless curly braces around statement(«ÉÓ¬8“’¡Äè1
+G	java:S106"+Replace this use of System.out by a logger.(ƒ«µ½8”’¡Äè1
+o	java:S100"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(¿Ó½Óûÿÿÿÿ8”’¡Äè1
+]
+java:S1854";Remove this useless assignment to local variable "vThread".(†Êÿ«ûÿÿÿÿ8°¡Äè1
+L	java:S106"+Replace this use of System.out by a logger.(ò­ëŸúÿÿÿÿ8•’¡Äè1
+N
+java:S1481",Remove this unused "vThread" local variable.(†Êÿ«ûÿÿÿÿ8Ÿ°¡Äè1
+o	java:S100""NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(£¬­°ûÿÿÿÿ8•’¡Äè1
+X
+java:S1854'"6Remove this useless assignment to local variable "t2".(Ÿñµüùÿÿÿÿ8åİ¡Äè1
+X
+java:S1854&"6Remove this useless assignment to local variable "t1".(ßª¯µøÿÿÿÿ8åİ¡Äè1
+L	java:S106#"+Replace this use of System.out by a logger.(ò­ëŸúÿÿÿÿ8æİ¡Äè1
+I
+java:S1481&"'Remove this unused "t1" local variable.(ßª¯µøÿÿÿÿ8çİ¡Äè1
+I
+java:S1481'"'Remove this unused "t2" local variable.(Ÿñµüùÿÿÿÿ8çİ¡Äè1
+a
+java:S1128"?Remove this unused import 'java.util.concurrent.ThreadFactory'.(ã’Ÿºúÿÿÿÿ8–’¡Äè1
